@@ -250,6 +250,14 @@ EXTRA_REJECT = [
     "lt.pardot.com",
     "pi.pardot.com",
     "click.em.pardot.com",
+    # AWAvenue 秋风规则 1.8.0 中本配置未覆盖的纯广告域名（2026-12-29 逐个核对：
+    # 仅取其 Only.Ads 分类；隐私/不受欢迎类如搜狗输入法、Statsig 功能开关、京东 ex/orbit
+    # 有误伤功能风险，未加入。另有 10 个已被远程规则集覆盖，不重复添加）
+    "a0.app.xiaomi.com", "ad.nbxskeji.com", "bootrealtime.uve.weibo.com",
+    "c.evidon.com", "c.gj.qq.com", "kepler.jd.com", "preload-click.uve.weibo.com",
+    "preload-impression.uve.weibo.com", "report.shunchangzhixing.com",
+    "sdk-adx.shanghailingye.cn", "sdkclick.uve.weibo.com", "sh.jd.com",
+    "tstatic.66mobi.com",
     "email.mailgun.net",
     "track.mailgun.org",
     "track.constantcontact.com",
