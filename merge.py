@@ -280,6 +280,8 @@ FORCE_PROXY = [
     "list-manage.com", "live.com", "mail.ru", "mailchimp.com", "microsoft.com",
     "mit.edu", "mozilla.org", "msn.com", "namu.wiki", "nasa.gov", "naver.com",
     "naver.jp", "nicovideo.jp", "pandora.com", "pbs.org", "roblox.com",
+    # GFWList 中的 www3.nhk.or.jp 被上游 nhk.or.jp 直连规则覆盖（2026-12-27 起验收失败），只强制该子域走代理
+    "www3.nhk.or.jp",
     "rutracker.org", "standard.co.uk", "target.com", "telegraph.co.uk",
     "theguardian.com", "urbandictionary.com", "vk.com", "washingtonpost.com",
     "weebly.com", "wikia.com", "wikimedia.org", "xfinity.com", "yahoo.co.jp",
